@@ -23,11 +23,12 @@ npm start
 npm test
 ```
 
-## Run tests with code coverage
+## Code coverage
 
 ```
 ng test --code-coverage
 ```
+[codecov.io results](https://app.codecov.io/github/Babali42/DrumBeatRepo)
 
 ## Run architecture tests
 
