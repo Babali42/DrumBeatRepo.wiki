@@ -23,6 +23,12 @@ npm start
 npm test
 ```
 
+## Run tests with code coverage
+
+```
+ng test --code-coverage
+```
+
 ## Run architecture tests
 
 - Architecture tests to verify we stuck to hexagonal architecture
