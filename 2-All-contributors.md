@@ -1,4 +1,4 @@
-## All contributors
+# All contributors
 
 I truly believe all contributions, even non-code contribution, need to be recognized and "shoot out".
 

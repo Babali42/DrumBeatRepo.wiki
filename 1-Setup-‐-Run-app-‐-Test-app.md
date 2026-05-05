@@ -1,6 +1,11 @@
+# Setup
+
+- The setup can be made locally on your computer.
+- [GitHub Codespace](https://docs.github.com/fr/codespaces/developing-in-a-codespace/creating-a-codespace-for-a-repository) is also a possible way to set up a dev environnement in the cloud.
+
 ## Requirements :
 
-- [Node](https://nodejs.org/fr/download)
+- [Node](https://nodejs.org/fr/download) and NPM
 
 ## Setup dev env :
 ```
@@ -15,12 +20,19 @@ npm install
 npm start
 ```
 
-## Run tests
+## Run angular tests
 - Angular karma test
   - component tests
 
 ```
 npm test
+```
+
+## Run vitest tests
+- Pure typeScript tests
+
+```
+npm vitest
 ```
 
 ## Code coverage

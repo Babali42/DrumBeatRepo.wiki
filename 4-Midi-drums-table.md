@@ -1,3 +1,14 @@
+# Midi drums table
+
+## Why this table ?
+
+This is useful when adding new musical genre and beats.
+
+Each track need to be specified by a midi number.
+
+This is used to order the tracks vertically, and will be used to import/export midi files.
+
+## The big table
 
 | Number | Instrument |
 |--------|-----------|

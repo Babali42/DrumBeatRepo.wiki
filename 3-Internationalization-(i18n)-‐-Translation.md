@@ -1,4 +1,4 @@
-# i18n Translation Notes
+# i18n Translation
 
 ## Setup
 - Uses `@ngx-translate/core` for translations
@@ -38,3 +38,9 @@ TestBed.configureTestingModule({
 1. Add keys to both `fr.json` and `en.json`
 2. Use nested structure for grouping (e.g., `export.*`, `controls.*`)
 3. Run `npm test` to verify no regressions
+
+## CI Test
+
+There is a key consistency test in the CI.
+
+It compares the .json of each language to the original in English and fails if a key is missing/different.
