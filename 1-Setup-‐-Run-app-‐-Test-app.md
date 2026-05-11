@@ -14,6 +14,19 @@ cd frontend/
 npm install
 ```
 
+## Setup dev env on github codespace :
+
+Add this in frontend/karma.conf.js
+````json
+    customLaunchers: {
+      ChromeHeadlessNoSandbox: {
+        base: 'ChromeHeadless',
+        flags: ['--no-sandbox', '--disable-gpu', '--disable-dev-shm-usage']
+      }
+    },
+    browsers: ['ChromeHeadlessNoSandbox'],
+````
+
 ## Launch app
 
 ```
