@@ -37,9 +37,17 @@ npm start
 - Angular karma test
   - component tests
 
+
 ```
 npm test
 ```
+
+It may be required to add the path to a chrome browser like this :
+```
+export CHROME_BIN=/snap/bin/chromium
+npm test
+```
+
 
 ## Run vitest tests
 - Pure typeScript tests
