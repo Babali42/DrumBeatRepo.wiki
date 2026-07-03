@@ -6,54 +6,16 @@
 ## Requirements :
 
 - [Node](https://nodejs.org/fr/download) and NPM
+- sbt
 
-## Setup dev env :
+## Setup dev env and first launch :
 ```
 git clone https://github.com/Babali42/DrumBeatRepo.git
-cd frontend/
+cd engine/
+sbt fastLinkJS
+cd ../frontend/
 npm install
-```
-
-## Setup dev env on github codespace :
-
-Add this in frontend/karma.conf.js
-````json
-    customLaunchers: {
-      ChromeHeadlessNoSandbox: {
-        base: 'ChromeHeadless',
-        flags: ['--no-sandbox', '--disable-gpu', '--disable-dev-shm-usage']
-      }
-    },
-    browsers: ['ChromeHeadlessNoSandbox'],
-````
-
-## Launch app
-
-```
 npm start
-```
-
-## Run angular tests
-- Angular karma test
-  - component tests
-
-
-```
-npm test
-```
-
-It may be required to add the path to a chrome browser like this :
-```
-export CHROME_BIN=/snap/bin/chromium
-npm test
-```
-
-
-## Run vitest tests
-- Pure typeScript tests
-
-```
-npm vitest
 ```
 
 ## Code coverage
