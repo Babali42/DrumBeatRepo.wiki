@@ -33,3 +33,8 @@ ng test --code-coverage
 ```
 npm test-jest
 ```
+
+## Error with chrome headless
+`which chromium`
+
+`EXPORT CHROME="//result of the previous command//"`
