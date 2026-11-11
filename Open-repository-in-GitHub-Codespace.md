@@ -23,6 +23,15 @@ If you want to write domain logic (sequencer commands), or new way to read json 
 
 4. A new tab with the codespace is opened, you'll just have to wait the setup to finish to have a working dev env
 
+> ### What happens on startup
+
+> - `angular-frontend`: runs `npm install` and installs Chromium (needed for Karma tests).
+> - `scala-backend`: runs `sbt fastLinkJS` and stays alive.
+> - The Angular dev server is forwarded on port **4200**.
+
+> First `sbt fastLinkJS` run downloads dependencies and can take a while. The Angular app needs `frontend/engine/main.js` to exist before it runs.
+
+
 ## Engine codespace
 1. Fork the repo
 2. Click the **Code** button
